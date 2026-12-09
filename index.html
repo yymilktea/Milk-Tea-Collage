@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Milk Tea Collage — Support</title>
+  <meta name="description" content="Support and contact information for Milk Tea Collage, a private, on-device photo journal.">
+  <style>
+    :root {
+      --paper: #faf7f1;
+      --card: #ffffff;
+      --ink: #26221d;
+      --muted: #6f685f;
+      --line: #e6ded1;
+      --accent: #a8613c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans", "Noto Sans CJK SC", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 56px 22px 72px; }
+    header { margin-bottom: 40px; }
+    h1 { margin: 0 0 8px; font-size: 30px; letter-spacing: -0.02em; }
+    .tagline { margin: 0; color: var(--muted); font-size: 17px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin: 0 0 18px;
+    }
+    h2 { margin: 0 0 14px; font-size: 19px; }
+    h3 { margin: 22px 0 4px; font-size: 16px; }
+    h3:first-of-type { margin-top: 0; }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    a { color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
+    a:hover { opacity: .75; }
+    .email { font-size: 18px; font-weight: 600; word-break: break-all; }
+    .note { color: var(--muted); font-size: 14px; }
+    footer { margin-top: 36px; color: var(--muted); font-size: 13px; text-align: center; }
+    @media (max-width: 480px) {
+      .wrap { padding: 36px 16px 56px; }
+      h1 { font-size: 26px; }
+      .card { padding: 20px 18px; border-radius: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Milk Tea Collage</h1>
+      <p class="tagline">A quiet photo journal for the little things. Everything stays on your iPhone.</p>
+    </header>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>Questions, bugs, or an idea for a feature? Write to:</p>
+      <p class="email"><a href="mailto:jimengyao@live.com">jimengyao@live.com</a></p>
+      <p class="note">The app also has a “Give feedback” row in Settings that opens a draft to this address. Nothing is sent in the background.</p>
+    </section>
+
+    <section class="card">
+      <h2>Frequently asked questions</h2>
+
+      <h3>Do I need an account?</h3>
+      <p>No. There is no sign-up, no login, and no server. Your journal lives only on the device where you create it.</p>
+
+      <h3>Where are my photos and words saved?</h3>
+      <p>Inside the app’s own local storage on your iPhone. Photos used in a collage, the captions you write, and the date band text are all kept locally. The Home Screen and Lock Screen widgets read the same on-device journal through a shared app group.</p>
+
+      <h3>How do I move my journal to a new iPhone?</h3>
+      <p>Milk Tea Collage Pro can export a journal backup file. Export it from Settings on the old device, then import that file in Settings on the new one. The file is yours — the developer never receives it.</p>
+
+      <h3>Does Archive search look up dates?</h3>
+      <p>Search matches the words you wrote in squares and the text of the date band. It does not search the automatically generated date label.</p>
+
+      <h3>Why is there a small mark on my export?</h3>
+      <p>Before Pro, exported and reviewed images carry a small watermark. Collages and squares on screen are never watermarked. Pro unlocks clean exports.</p>
+
+      <h3>Does the app upload or track anything?</h3>
+      <p>No. There are no analytics, ads, or third-party tracking SDKs. Purchases are handled by Apple through StoreKit; payment details go to Apple, not to the developer.</p>
+    </section>
+
+    <section class="card">
+      <h2>Privacy</h2>
+      <p>Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+    </section>
+
+    <footer>© 2026 Mengyao J. All rights reserved.</footer>
+  </main>
+</body>
+</html>
